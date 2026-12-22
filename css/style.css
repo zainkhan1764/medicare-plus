@@ -311,3 +311,122 @@ a {
 .hero .btn:not(.btn-outline):hover {
     background-color: #e0f4ff;
 }
+/* ===========================================
+   Doctors & Services pages
+   =========================================== */
+
+/* Top banner (same look as .page-header) */
+.page-banner {
+    background: linear-gradient(135deg, var(--primary-dark), var(--accent));
+    color: var(--white);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.page-banner h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* Section spacing */
+.doctors-section,
+.services-section {
+    padding: 70px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #666666;
+}
+
+/* Card grids */
+.doctors-grid,
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* Doctor cards */
+.doctor-card,
+.service-card {
+    background-color: var(--white);
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.doctor-card:hover,
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.doctor-card h3,
+.service-card h3 {
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.doctor-specialty {
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.doctor-info {
+    color: #666666;
+    font-size: 14px;
+}
+
+.doctor-card .btn {
+    margin-top: 15px;
+}
+
+/* Service cards */
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #666666;
+    margin-bottom: 15px;
+}
+
+.service-link {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.service-link:hover {
+    color: var(--primary-dark);
+}
+
+/* Call to action at the bottom of Services */
+.cta-section {
+    background-color: var(--light-bg);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.cta-section h2 {
+    font-size: 28px;
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+}
+
+.cta-section p {
+    margin-bottom: 25px;
+}
