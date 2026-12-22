@@ -54,8 +54,8 @@ medicare-plus/
 | Name | Role | Work |
 |------|------|------|
 | Zain Ul Abideen (Group Leader) | Home page and theme | `index.html`, navbar, footer, `style.css`, README |
-| MEMBER 2 NAME | Doctors and services | `doctors.html`, `services.html` |
-| MEMBER 3 NAME | Booking and info pages | `appointment.html`, `about.html`, `contact.html` |
+| Izza Zubair | Doctors and services | `doctors.html`, `services.html` |
+| Ayesha Noor | Booking and info pages | `appointment.html`, `about.html`, `contact.html` |
 
 ## Project Board
 
