@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | MediCare Plus</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">🩺 MediCare Plus</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="appointment.html" class="active">Appointment</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Book an Appointment</h1>
+            <p>Schedule your appointment with MediCare Plus.</p>
+        </div>
+    </header>
+
+    <!-- Appointment Form -->
+    <section class="section">
+        <div class="container">
+
+            <h2 class="section-title">Appointment Form</h2>
+            <p class="section-subtitle">
+                Please enter your details to request an appointment.
+            </p>
+
+            <form class="form-box" id="appointmentForm">
+
+                <label for="name">Patient Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter your phone number" required>
+
+                <label for="department">Select Department</label>
+                <select id="department" name="department" required>
+                    <option value="">Choose a department</option>
+                    <option value="Cardiology">Cardiology</option>
+                    <option value="Dental Care">Dental Care</option>
+                    <option value="Child Care">Child Care</option>
+                    <option value="General Medicine">General Medicine</option>
+                </select>
+
+                <label for="doctor">Select Doctor</label>
+                <select id="doctor" name="doctor" required>
+                    <option value="">Choose a doctor</option>
+                    <option value="Dr. Ahmed">Dr. Ahmed</option>
+                    <option value="Dr. Sara">Dr. Sara</option>
+                    <option value="Dr. Ali">Dr. Ali</option>
+                </select>
+
+                <label for="date">Appointment Date</label>
+                <input type="date" id="date" name="date" required>
+
+                <button type="submit" class="btn">
+                    Submit Appointment
+                </button>
+
+                <p id="appointmentMessage" role="status"
+                   style="margin-top: 15px; color: #0077b6;">
+                </p>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- Doctors Table -->
+    <section class="section section-light">
+        <div class="container">
+
+            <h2 class="section-title">Our Available Doctors</h2>
+            <p class="section-subtitle">
+                Select a doctor according to your healthcare needs.
+            </p>
+
+            <div style="overflow-x: auto;">
+                <table style="width:100%; border-collapse:collapse; background:white; text-align:left;">
+                    <thead>
+                        <tr style="background:#0077b6; color:white;">
+                            <th style="padding:12px;">Doctor Name</th>
+                            <th style="padding:12px;">Department</th>
+                            <th style="padding:12px;">Specialization</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td style="padding:12px;">Dr. Ahmed</td>
+                            <td style="padding:12px;">Cardiology</td>
+                            <td style="padding:12px;">Heart Care</td>
+                        </tr>
+
+                        <tr style="background:#f0f8ff;">
+                            <td style="padding:12px;">Dr. Sara</td>
+                            <td style="padding:12px;">Dental Care</td>
+                            <td style="padding:12px;">Dentistry</td>
+                        </tr>
+
+                        <tr>
+                            <td style="padding:12px;">Dr. Ali</td>
+                            <td style="padding:12px;">Child Care</td>
+                            <td style="padding:12px;">Pediatrics</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p style="margin-top:15px; text-align:center;">
+                Note: Doctor information is provided as sample project data.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div>
+                    <h3>MediCare Plus</h3>
+                    <p>Your Health, Our Priority.</p>
+                </div>
+
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="doctors.html">Doctors</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="appointment.html">Appointment</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Contact Us</h3>
+                    <p>Islamabad, Pakistan</p>
+                    <p>+92 300 0000000</p>
+                    <p>info@medicareplus.com</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 MediCare Plus. All Rights Reserved.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
